@@ -4,7 +4,7 @@ A personal robotics project covering mechanical design, embedded motor control, 
 
 **Current status:** the assembled robot performs button-controlled pose transitions, including standing from a retracted pose on the ground and returning to retracted. A separate Python model now implements planar and 3D leg kinematics, crawl gait timing, and support-triangle analysis. The gait animation is offline; walking and active balance control have not been demonstrated on the robot.
 
-*Updated: 1 October 2026.*
+*Updated: 30th December 2026 (updated CAD model image).*
 
 ## Photos and videos
 
